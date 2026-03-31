@@ -1,0 +1,2 @@
+# DAX-FUNCTIONS-IN-POWER-BI-assignment-
+DAX FUNCTIONS IN POWER BI solution 
